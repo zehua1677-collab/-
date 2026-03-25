@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>义虎照明 | YiHu - 驭光前行</title>
+    <style>
+        /* 基础样式重置 */
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'PingFang SC', 'Helvetica Neue', 'Arial', sans-serif;
+            background-color: #0a0a0a; /* 暗夜底色 */
+            color: #ffffff;
+            overflow: hidden;
+        }
+
+        /* Hero 容器 */
+        .hero-container {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            padding: 0 10%;
+            background: radial-gradient(circle at 70% 30%, #1a1a1a 0%, #050505 100%);
+        }
+
+        /* 模拟手电筒强光束效果 */
+        .light-beam {
+            position: absolute;
+            top: 20%;
+            right: -10%;
+            width: 800px;
+            height: 400px;
+            background: conic-gradient(from 90deg at 100% 50%, rgba(0, 150, 255, 0.15), transparent);
+            filter: blur(80px);
+            transform: rotate(-15deg);
+            animation: lightPulse 5s infinite alternate;
+        }
+
+        /* 文案内容区 */
+        .content {
+            position: relative;
+            z-index: 10;
+            max-width: 600px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: fadeInUp 1.5s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+            animation-delay: 0.5s;
+        }
+
+        .brand-name {
+            font-size: 1.2rem;
+            letter-spacing: 8px;
+            color: #888;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .main-title {
+            font-size: 3.5rem;
+            font-weight: 600;
+            line-height: 1.2;
+            margin-bottom: 24px;
+            background: linear-gradient(to bottom, #ffffff, #999);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .sub-title {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #aaaaaa;
+            margin-bottom: 40px;
+            font-weight: 300;
+        }
+
+        /* 商务感按钮 */
+        .cta-button {
+            display: inline-block;
+            padding: 15px 45px;
+            border: 1px solid rgba(255,255,255,0.3);
+            color: #fff;
+            text-decoration: none;
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-button:hover {
+            border-color: #007AFF;
+            box-shadow: 0 0 20px rgba(0, 122, 255, 0.4);
+            background-color: rgba(255,255,255,0.05);
+        }
+
+        /* 动画定义 */
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes lightPulse {
+            from { opacity: 0.6; transform: rotate(-15deg) scale(1); }
+            to { opacity: 0.9; transform: rotate(-13deg) scale(1.05); }
+        }
+
+        /* 装饰元素：科技感网格 */
+        .grid-overlay {
+            position: absolute;
+            inset: 0;
+            background-image: linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px), 
+                              linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+            background-size: 50px 50px;
+            z-index: 1;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="hero-container">
+        <div class="grid-overlay"></div>
+        
+        <div class="light-beam"></div>
+
+        <div class="content"><section style="padding: 100px 10%; background: #050505; position: relative; z-index: 10;">
+    <h2 style="font-size: 2rem; margin-bottom: 50px; border-left: 4px solid #007AFF; padding-left: 20px;">核心系列</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px;">
+        
+        <div style="background: #111; padding: 40px; border: 1px solid #222; transition: 0.3s;" onmouseover="this.style.borderColor='#444'" onmouseout="this.style.borderColor='#222'">
+            <div style="height: 200px; background: #1a1a1a; margin-bottom: 20px; display: flex; align-items: center; justify-content: center; color: #444;">[ 待置入：探险系列高清图 ]</div>
+            <h3 style="color: #fff; margin-bottom: 10px;">Titan X1 探险级</h3>
+            <p style="color: #888; font-size: 0.9rem;">12000 流明 | 800米远射 | IP68防水</p>
+        </div>
+
+        <div style="background: #111; padding: 40px; border: 1px solid #222; transition: 0.3s;">
+            <div style="height: 200px; background: #1a1a1a; margin-bottom: 20px; display: flex; align-items: center; justify-content: center; color: #444;">[ 待置入：商务系列高清图 ]</div>
+            <h3 style="color: #fff; margin-bottom: 10px;">Elite S2 商务通勤</h3>
+            <p style="color: #888; font-size: 0.9rem;">航空铝身 | 磁吸充电 | 极简美学</p>
+        </div>
+
+    </div>
+</section>
+            <div class="brand-name">YIHU | 义虎照明</div>
+            <h1 class="main-title">驭光前行<br>探索未知边界</h1>
+            <p class="sub-title">
+                义虎旗舰系列，为户外探险而生。<br>
+                结合航空级精密工业美学与极致流明性能，在深邃夜色中，赋予您掌控全局的底气。
+            </p>
+            <a href="#" class="cta-button">立即探索产品系列</a>
+        </div>
+    </div>
+
+</body>
+</html>
